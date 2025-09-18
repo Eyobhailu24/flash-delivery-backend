@@ -1,16 +1,17 @@
-
 [
   {
-    "name": "Bishoftu Burger House",
+    "name": "Cochin Fried Chicken",
+    "img": "https://t3.ftcdn.net/jpg/06/10/82/10/360_F_610821014_f7Jm2AO7taNJwEIlNDTxCkb4s4thrZlu.jpg",
     "description": "Best burgers in Bishoftu with fresh ingredients.",
     "phone": "+251911223344",
-    "address": "Piassa, Bishoftu",
+    "address": "Menahriya, Bishoftu",
     "is_open": true,
     "opening_time": "09:00",
     "closing_time": "22:00",
     "menu": [
       {
         "category": "Burgers",
+        "image": "https://www.foodandwine.com/thmb/DI29Houjc_ccAtFKly0BbVsusHc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/crispy-comte-cheesburgers-FT-RECIPE0921-6166c6552b7148e8a8561f7765ddf20b.jpg",
         "items": [
           {
             "name": "Cheese Burger",
@@ -30,11 +31,14 @@
       },
       {
         "category": "Drinks",
+        "image":"https://t4.ftcdn.net/jpg/02/84/65/61/360_F_284656117_sPF8gVWaX627bq5qKrlrvCz1eFfowdBf.jpg",
         "items": [
           {
             "name": "Coca Cola",
             "price": 50,
             "is_available": true
+            
+            
           },
           {
             "name": "Fresh Juice",
@@ -47,10 +51,128 @@
     ]
   },
   {
-    "name": "Lake View Pizza",
+    "name": "Classic Noodle and Burger",
+    "img":"https://media.istockphoto.com/id/857927726/photo/pasta-with-meat-tomato-sauce-and-vegetables.jpg?s=612x612&w=0&k=20&c=1bcoXcBKM7Hb1ASweDx-vcwXEgy-WrCGM71dVP2Cp0w=",
     "description": "Delicious wood-fired pizzas near Lake Bishoftu.",
     "phone": "+251922334455",
+    "address": "Zukala, Bishoftu",
+    "is_open": true,
+    "opening_time": "10:00",
+    "closing_time": "23:00",
+    "menu": [
+      {
+        "category": "Pizzas",
+        "image": "https://www.allrecipes.com/thmb/aefJMDXKqs42oAP71dQuYf_-Qdc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6776_Pizza-Dough_ddmfs_4x3_1724-fd91f26e0bd6400a9e89c6866336532b.jpg",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Classic tomato, mozzarella, and basil.",
+            "price": 300,
+            "is_available": true
+          },
+          {
+            "name": "Pepperoni",
+            "description": "Spicy beef pepperoni with cheese.",
+            "price": 350,
+            "is_available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cool burger, pizza & Juice",
+    "img": "https://t4.ftcdn.net/jpg/06/15/14/85/360_F_615148591_7syVjfnwYHhuLxk37jQhJ2N4648EMdtV.jpg",
+    "description": "Delicious wood-fired pizzas near Lake",
+    "phone": "+251922334455",
     "address": "Lake Side, Bishoftu",
+    "is_open": true,
+    "opening_time": "10:00",
+    "closing_time": "23:00",
+    "menu": [
+      {
+        "category": "Pizzas",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Classic tomato, mozzarella, and basil.",
+            "price": 300,
+            "is_available": true
+          },
+          {
+            "name": "Pepperoni",
+            "description": "Spicy beef pepperoni with cheese.",
+            "price": 350,
+            "is_available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shakach Bar and Restaurant",
+    "img": "https://thestayathomechef.com/wp-content/uploads/2024/03/Most-Amazing-Lasagna_Square-2-1200x752.jpg",
+    "description": "Delicious wood-fired Burgers near Lake Bishoftu.",
+    "phone": "+251922334455",
+    "address": "lemlem, Bishoftu",
+    "is_open": true,
+    "opening_time": "10:00",
+    "closing_time": "23:00",
+    "menu": [
+      {
+        "category": "Pizzas",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Classic tomato, mozzarella, and basil.",
+            "price": 300,
+            "is_available": true
+          },
+          {
+            "name": "Pepperoni",
+            "description": "Spicy beef pepperoni with cheese.",
+            "price": 350,
+            "is_available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "TRAMA BAR & RESTAURANT",
+    "img": "https://www.datocms-assets.com/129288/1725461261-big-juicy-burgers.jpg",
+    "description": "Delicious wood-fired pizzas near Lake Bishoftu.",
+    "phone": "+251922334455",
+    "address": "lemlem, Bishoftu",
+    "is_open": true,
+    "opening_time": "10:00",
+    "closing_time": "23:00",
+    "menu": [
+      {
+        "category": "Pizzas",
+        "items": [
+          {
+            "name": "Margherita",
+            "description": "Classic tomato, mozzarella, and basil.",
+            "price": 300,
+            "is_available": true
+          },
+          {
+            "name": "Pepperoni",
+            "description": "Spicy beef pepperoni with cheese.",
+            "price": 350,
+            "is_available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "7 LAKES Indian Restaurant",
+    "img": "https://www.blueosa.com/wp-content/uploads/2020/01/the-best-top-10-indian-dishes.jpg",
+    "description": "Delicious wood-fired pizzas near Lake Bishoftu.",
+    "phone": "+251922334455",
+    "address": "Mekelakeya, Bishoftu",
     "is_open": true,
     "opening_time": "10:00",
     "closing_time": "23:00",

@@ -30,6 +30,7 @@ const MenuCategorySchema = new mongoose.Schema(
       required: true,
       trim: true,
     },
+    image:String,
     items: [MenuItemSchema],
   },
   { _id: true }
@@ -46,6 +47,7 @@ const restaurantSchema = new mongoose.Schema({
     required: true,
     trim: true,
   },
+  img: String,
   description: String,
   phone: {
     type: String,
