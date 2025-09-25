@@ -50,7 +50,8 @@ exports.placeOrder = async (req, res, next) => {
       total_amount,
       status,
       created_at,
-    });
+    })
+
 
     res.status(200).json({
       status: 'successfully ordered',
@@ -70,7 +71,7 @@ exports.getMyOrders = async (req, res, next) => {
   try {
     const order = await Order.find({
       customer_id: req.user.id,
-    }).populate('restaurant_id')
+    }).populate('restaurant_id').populate('customer_id')
       .sort({ created_at: -1 });
 
     res.status(200).json({

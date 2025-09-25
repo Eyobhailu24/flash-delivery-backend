@@ -6,8 +6,10 @@ const router = express.Router();
 
 router
   .route('/:restaurantId')
-  .post(authController.protect, orderController.placeOrder)
+  .post(authController.protect, orderController.placeOrder);
 
-router.route('/').get(authController.protect,orderController.getMyOrders)
+router
+  .route('/')
+  .get(authController.protect, orderController.getMyOrders);
 
 module.exports = router;

@@ -1,8 +1,7 @@
 const { type } = require('express/lib/response');
-const mongoose = require('mongoose')
+const mongoose = require('mongoose');
 
 const MenuItemSchema = new mongoose.Schema(
-  
   {
     name: {
       type: String,
@@ -30,7 +29,7 @@ const MenuCategorySchema = new mongoose.Schema(
       required: true,
       trim: true,
     },
-    image:String,
+    image: String,
     items: [MenuItemSchema],
   },
   { _id: true }
@@ -70,6 +69,9 @@ const restaurantSchema = new mongoose.Schema({
   },
 });
 
-const Restaurant = mongoose.model('Restaurant',restaurantSchema)
+const Restaurant = mongoose.model(
+  'Restaurant',
+  restaurantSchema
+);
 
-module.exports = Restaurant
+module.exports = Restaurant;
