@@ -1,5 +1,6 @@
 const Restaurant = require('../models/restaurantModel');
 const Order = require('../models/orderModel');
+const res = require('express/lib/response');
 
 exports.placeOrder = async (req, res, next) => {
   try {
@@ -56,7 +57,7 @@ exports.placeOrder = async (req, res, next) => {
     res.status(200).json({
       status: 'successfully ordered',
       data: {
-        order: newOrder,
+        newOrder,
       },
     });
   } catch (err) {
@@ -88,3 +89,25 @@ exports.getMyOrders = async (req, res, next) => {
     });
   }
 };
+
+exports.updateMyOrders = async (req, res, next) =>{
+  try{
+    const order = await Order.findByIdAndUpdate(req.params.id, req.body, {
+      new: true,
+      runValidators: true,
+    });
+
+    res.status(200).json({
+      status: 'success',
+      data: {
+        order: order,
+      },
+    })
+  }catch(err){
+    res.status(400).json({
+      status: 'failed',
+      message: err.message,
+    });
+  
+  }
+}

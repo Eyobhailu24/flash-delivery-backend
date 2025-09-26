@@ -50,7 +50,7 @@ const orderSchema = new mongoose.Schema({
   payment: {
     method: {
       type: String,
-      enum: ["cash_on_delivery", "mobile_money", "card"],
+      enum: ["cash_on_delivery", "chapa"],
       default: "cash_on_delivery"
     },
     status: {
