@@ -92,6 +92,7 @@
     "menu": [
       {
         "category": "Pizzas",
+        "image": "https://www.allrecipes.com/thmb/aefJMDXKqs42oAP71dQuYf_-Qdc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6776_Pizza-Dough_ddmfs_4x3_1724-fd91f26e0bd6400a9e89c6866336532b.jpg",
         "items": [
           {
             "name": "Margherita",
@@ -121,6 +122,7 @@
     "menu": [
       {
         "category": "Pizzas",
+        "image": "https://www.allrecipes.com/thmb/aefJMDXKqs42oAP71dQuYf_-Qdc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6776_Pizza-Dough_ddmfs_4x3_1724-fd91f26e0bd6400a9e89c6866336532b.jpg",
         "items": [
           {
             "name": "Margherita",
@@ -150,6 +152,7 @@
     "menu": [
       {
         "category": "Pizzas",
+        "image": "https://www.allrecipes.com/thmb/aefJMDXKqs42oAP71dQuYf_-Qdc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6776_Pizza-Dough_ddmfs_4x3_1724-fd91f26e0bd6400a9e89c6866336532b.jpg",
         "items": [
           {
             "name": "Margherita",
@@ -179,12 +182,14 @@
     "menu": [
       {
         "category": "Pizzas",
+        "image": "https://www.allrecipes.com/thmb/aefJMDXKqs42oAP71dQuYf_-Qdc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6776_Pizza-Dough_ddmfs_4x3_1724-fd91f26e0bd6400a9e89c6866336532b.jpg",
         "items": [
           {
             "name": "Margherita",
             "description": "Classic tomato, mozzarella, and basil.",
             "price": 300,
             "is_available": true
+            
           },
           {
             "name": "Pepperoni",

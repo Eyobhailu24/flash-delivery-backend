@@ -69,6 +69,16 @@ const orderSchema = new mongoose.Schema({
   }
 });
 
+orderSchema.virtual('payments', {
+  ref: 'Payment', // The model to use
+  localField: '_id', // Order._id
+  foreignField: 'order_id', // Payment.order_id
+});
+
+orderSchema.set('toObject', { virtuals: true });
+orderSchema.set('toJSON', { virtuals: true });
+
+
 const Order = mongoose.model('Order',orderSchema)
 
 module.exports = Order;
