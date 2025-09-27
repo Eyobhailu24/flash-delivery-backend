@@ -18,6 +18,10 @@ const MenuItemSchema = new mongoose.Schema(
       default: true,
     },
     image_url: String,
+    discount: {
+      type: Number,
+      default: null
+    }
   },
   { _id: true }
 ); // keep _id for each item
