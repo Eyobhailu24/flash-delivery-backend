@@ -20,7 +20,7 @@ const userSchema = new mongoose.Schema({
   photo: String,
   role: {
     type: String,
-    enum: ['user', 'admin', 'deliver-man'],
+    enum: ['user', 'admin', 'delivery-man'],
     default: 'user',
   },
   password: {

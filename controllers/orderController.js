@@ -51,8 +51,7 @@ exports.placeOrder = async (req, res, next) => {
       total_amount,
       status,
       created_at,
-    })
-
+    });
 
     res.status(200).json({
       status: 'successfully ordered',
@@ -72,7 +71,11 @@ exports.getMyOrders = async (req, res, next) => {
   try {
     const order = await Order.find({
       customer_id: req.user.id,
-    }).populate('restaurant_id').populate('customer_id').populate("payments")
+    })
+      .populate('restaurant_id')
+      .populate('customer_id')
+      .populate('payments')
+      .populate('delivery')
       .sort({ created_at: -1 });
 
     res.status(200).json({
@@ -90,24 +93,27 @@ exports.getMyOrders = async (req, res, next) => {
   }
 };
 
-exports.updateMyOrders = async (req, res, next) =>{
-  try{
-    const order = await Order.findByIdAndUpdate(req.params.id, req.body, {
-      new: true,
-      runValidators: true,
-    });
+exports.updateMyOrders = async (req, res, next) => {
+  try {
+    const order = await Order.findByIdAndUpdate(
+      req.params.id,
+      req.body,
+      {
+        new: true,
+        runValidators: true,
+      }
+    );
 
     res.status(200).json({
       status: 'success',
       data: {
         order: order,
       },
-    })
-  }catch(err){
+    });
+  } catch (err) {
     res.status(400).json({
       status: 'failed',
       message: err.message,
     });
-  
   }
-}
+};

@@ -6,7 +6,7 @@ const router = express.Router();
 
 router
   .route('/:restaurantId')
-  .post(authController.protect, orderController.placeOrder);
+  .post(authController.protect,authController.restrictTo('user'), orderController.placeOrder);
 
 router
   .route('/')

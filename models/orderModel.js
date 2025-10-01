@@ -32,8 +32,6 @@ const orderSchema = new mongoose.Schema({
     required: true
   },
   delivery_address: {
-    street: String,
-    landmark: String,
     latitude: Number,
     longitude: Number
   },
@@ -73,6 +71,11 @@ orderSchema.virtual('payments', {
   ref: 'Payment', // The model to use
   localField: '_id', // Order._id
   foreignField: 'order_id', // Payment.order_id
+});
+orderSchema.virtual('delivery', {
+  ref: 'Delivery', // The model to use
+  localField: '_id', // Order._id
+  foreignField: 'order_id', // Delivery.order_id
 });
 
 orderSchema.set('toObject', { virtuals: true });
